@@ -1,4 +1,4 @@
-## Updated on 2026.11.29
+## Updated on 2026.11.30
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -15,6 +15,26 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-26**|**MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies**|Hongze Fu et.al.|[2611.36715](https://arxiv.org/abs/2611.36715)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**LEAP: Lean as Policy for Verifiable Robot Control**|Weichen Fan et.al.|[2611.36564](https://arxiv.org/abs/2611.36564)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**The Right Kind of Wrong: Counterfactual Data for Reward Learning in Manipulation**|Gokul Kannan Thiruvenkadam et.al.|[2611.36563](https://arxiv.org/abs/2611.36563)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**Peeled Depth as a Unified Action Interface for Dexterous World Models**|Alara Dirik et.al.|[2611.36535](https://arxiv.org/abs/2611.36535)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**ChangeWAM: Bidirectional Change Guidance for World-Action Models**|Hanxue Zhang et.al.|[2611.36356](https://arxiv.org/abs/2611.36356)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**PACE-Bench: Physical-interaction Attribution and Capability Evaluation for Vision-Language-Action Policies**|Ta Khanh Ly et.al.|[2611.36256](https://arxiv.org/abs/2611.36256)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling**|Jingpeng Yang et.al.|[2611.36219](https://arxiv.org/abs/2611.36219)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**DiNBV-Grasp: Real-Time, Distance-Aware Two-Stage Next-Best-View Planning for Robotic Grasping**|Zilong Xie et.al.|[2611.36201](https://arxiv.org/abs/2611.36201)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**DexGO: Dexterous Grasp Transition with Object Relocation**|Jiaxin Li et.al.|[2611.36195](https://arxiv.org/abs/2611.36195)|**[link](https://github.com/egoista0326/dexgo)**|
+|**2026-11-26**|**RoboField: Unstructured Scene Generation and Task-Adaptive Simulation**|Yujia Xie et.al.|[2611.36161](https://arxiv.org/abs/2611.36161)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**Grasping in the Dark with In-Hand Proximity: Integrating and Verifying a New Modality in VLAs**|Simon Won-Jin Kim et.al.|[2611.36143](https://arxiv.org/abs/2611.36143)|null|
+|**2026-11-26**|**TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics**|Haibo Hu et.al.|[2611.36064](https://arxiv.org/abs/2611.36064)|null|
+|**2026-11-26**|**Speculative Action Generation for World Action Models**|Lingkun Xiu et.al.|[2611.36009](https://arxiv.org/abs/2611.36009)|null|
+|**2026-11-26**|**GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation**|Xiangyang Liu et.al.|[2611.35867](https://arxiv.org/abs/2611.35867)|null|
+|**2026-11-26**|**Anchoring Attention in Clutter: Mask-Guided Latent Distillation for Vision-Language-Action Towards Dexterous Grasping**|Xuanyu Zhang et.al.|[2611.35840](https://arxiv.org/abs/2611.35840)|null|
+|**2026-11-26**|**AngularFM: Flow Matching on Joint Circles for Robot Manipulation**|Jiahang Tu et.al.|[2611.35721](https://arxiv.org/abs/2611.35721)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**Boundary Fragility in Chunked Robot Manipulation and Post-Training**|Qiancheng Zhou et.al.|[2611.35684](https://arxiv.org/abs/2611.35684)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation**|Hu Fu et.al.|[2611.35591](https://arxiv.org/abs/2611.35591)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**FloatGate: Contact-Risk-Aware Visual Updates for Free-Floating Capture in Simulated Spacecraft Cabins**|Jia Deng et.al.|[2611.35521](https://arxiv.org/abs/2611.35521)|null|
+|**2026-11-25**|**RoboTrack: Point Tracking for Real-World Robotic Manipulation**|Vincent Shao et.al.|[2611.35306](https://arxiv.org/abs/2611.35306)|**[link](https://github.com/allenai/robotrack)**|
 |**2026-11-25**|**DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses**|Meenal Parakh et.al.|[2611.34936](https://arxiv.org/abs/2611.34936)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-11-25**|**Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs**|Agelos Kratimenos et.al.|[2611.34914](https://arxiv.org/abs/2611.34914)|**[link](https://github.com/Vincentqyw/cv-arxiv-daily)**|
 |**2026-11-25**|**SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator**|Xiang Li et.al.|[2611.34750](https://arxiv.org/abs/2611.34750)|**[link](https://github.com/luohongk/Embodied-AI-Daily)**|
@@ -364,16 +384,31 @@
 |**2026-10-23**|**Tiny Recursive Policy: Recursive Latent Refinement for Visuomotor Control**|Hakan Aktas et.al.|[2610.33288](https://arxiv.org/abs/2610.33288)|**[link](https://github.com/RainbowNebula/robot-paper-daily)**|
 |**2026-10-23**|**ORBIT: A Modular Multi-finger Robotic Hand Platform with Rotational Finger Reconfiguration**|Benito Ribadeneira et.al.|[2610.33241](https://arxiv.org/abs/2610.33241)|**[link](https://github.com/RainbowNebula/robot-paper-daily)**|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
 ## Vision Language Action Model
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-11-25**|**Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs**|Agelos Kratimenos et.al.|[2611.34914](https://arxiv.org/abs/2611.34914)|**[link](https://github.com/Vincentqyw/cv-arxiv-daily)**|
-|**2026-11-25**|**HOG-WAM: Improving Visual Robustness through Future Gradient Prediction**|Boxuan Dong et.al.|[2611.34811](https://arxiv.org/abs/2611.34811)|**[link](https://github.com/luohongk/Embodied-AI-Daily)**|
-|**2026-11-25**|**A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models**|Yuhao Luo et.al.|[2611.34698](https://arxiv.org/abs/2611.34698)|null|
-|**2026-11-25**|**Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution**|Yusen Feng et.al.|[2611.34655](https://arxiv.org/abs/2611.34655)|**[link](https://github.com/nav4manip-anonymous/Nav4Manip)**|
+|**2026-11-26**|**How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models**|Pedro Moreira et.al.|[2611.36676](https://arxiv.org/abs/2611.36676)|null|
+|**2026-11-26**|**LEAP: Lean as Policy for Verifiable Robot Control**|Weichen Fan et.al.|[2611.36564](https://arxiv.org/abs/2611.36564)|null|
+|**2026-11-26**|**SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models**|Ruiqi Xie et.al.|[2611.36361](https://arxiv.org/abs/2611.36361)|null|
+|**2026-11-26**|**ChangeWAM: Bidirectional Change Guidance for World-Action Models**|Hanxue Zhang et.al.|[2611.36356](https://arxiv.org/abs/2611.36356)|null|
+|**2026-11-26**|**Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling**|Jingpeng Yang et.al.|[2611.36219](https://arxiv.org/abs/2611.36219)|null|
+|**2026-11-26**|**TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics**|Haibo Hu et.al.|[2611.36064](https://arxiv.org/abs/2611.36064)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**Speculative Action Generation for World Action Models**|Lingkun Xiu et.al.|[2611.36009](https://arxiv.org/abs/2611.36009)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**AngularFM: Flow Matching on Joint Circles for Robot Manipulation**|Jiahang Tu et.al.|[2611.35721](https://arxiv.org/abs/2611.35721)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**Focus and Follow: Action-Guided Patch Allocation with Temporal Priors for Vision-Language-Action Models**|Yunkai Guo et.al.|[2611.35694](https://arxiv.org/abs/2611.35694)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**Endogenous and Exogenous Memory for World Action Models**|Zerui Gong et.al.|[2611.35690](https://arxiv.org/abs/2611.35690)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice**|Yu Liu et.al.|[2611.35609](https://arxiv.org/abs/2611.35609)|**[link](https://github.com/RainyRobo/SeGo-WAM)**|
+|**2026-11-26**|**SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation**|Hu Fu et.al.|[2611.35591](https://arxiv.org/abs/2611.35591)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**Benchmarking Without Teaching: Unlearnable Robotic Demonstrations for Vision-Language-Action Models**|Jiaming He et.al.|[2611.35392](https://arxiv.org/abs/2611.35392)|null|
+|**2026-11-25**|**What Transfers from Judging Grasps? Graded Action Assessment as Pre-Training for Vision-Language-Action Models**|Jayaraman J. Thiagarajan et.al.|[2611.35161](https://arxiv.org/abs/2611.35161)|null|
+|**2026-11-25**|**EponaX: Recipes for Training and Deploying World-Action Models in the Real World**|Mingxiao Li et.al.|[2611.35081](https://arxiv.org/abs/2611.35081)|null|
+|**2026-11-25**|**Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs**|Agelos Kratimenos et.al.|[2611.34914](https://arxiv.org/abs/2611.34914)|null|
+|**2026-11-25**|**HOG-WAM: Improving Visual Robustness through Future Gradient Prediction**|Boxuan Dong et.al.|[2611.34811](https://arxiv.org/abs/2611.34811)|null|
+|**2026-11-25**|**A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models**|Yuhao Luo et.al.|[2611.34698](https://arxiv.org/abs/2611.34698)|**[link](https://github.com/Vincentqyw/cv-arxiv-daily)**|
+|**2026-11-25**|**Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution**|Yusen Feng et.al.|[2611.34655](https://arxiv.org/abs/2611.34655)|**[link](https://github.com/Vincentqyw/cv-arxiv-daily)**|
 |**2026-11-25**|**M$^{2}$AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation**|Liufan Tan et.al.|[2611.34560](https://arxiv.org/abs/2611.34560)|**[link](https://github.com/Vincentqyw/cv-arxiv-daily)**|
 |**2026-11-25**|**One Patch, Many Policies: Object-Associated Physical Patch Attacks on Robotic Manipulation**|Yiqian Liu et.al.|[2611.34360](https://arxiv.org/abs/2611.34360)|**[link](https://github.com/luohongk/Embodied-AI-Daily)**|
 |**2026-11-25**|**WAtcher: Watching Ahead for Safe Robotic Manipulation with Efficient World-Action Models**|Ziyu Shan et.al.|[2611.34124](https://arxiv.org/abs/2611.34124)|**[link](https://huggingface.co/datasets/LevinShan/300Question-Bench)**|
@@ -622,29 +657,31 @@
 |**2026-10-19**|**PICA-WAM: Visual Perturbation Invariance via Cross-Appearance Self-Alignment in World Action Models**|Yude Zou et.al.|[2610.26813](https://arxiv.org/abs/2610.26813)|**[link](https://huggingface.co/models/xdzouyd/PICA-WAM)**|
 |**2026-10-25**|**Robot Learning with Vision-Language-Action Models for Agricultural Manipulation**|Hamid Hafezi et.al.|[2610.26717](https://arxiv.org/abs/2610.26717)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
 ## Humnaoid
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-26**|**HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA**|Guanyu Cai et.al.|[2611.36260](https://arxiv.org/abs/2611.36260)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
+|**2026-11-26**|**DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction**|Zhenyu Wei et.al.|[2611.35954](https://arxiv.org/abs/2611.35954)|**[link](https://github.com/cold-young/robotics_paper_daily)**|
 |**2026-11-24**|**EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances**|Yiming Zeng et.al.|[2611.32260](https://arxiv.org/abs/2611.32260)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
 |**2026-11-23**|**CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors**|Lijun Han et.al.|[2611.30449](https://arxiv.org/abs/2611.30449)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
 |**2026-11-22**|**Into My Arms: Structured reinforcement learning for autonomous transport of objects and humans**|Elle Miller et.al.|[2611.29771](https://arxiv.org/abs/2611.29771)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
-|**2026-11-23**|**BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight**|Zhaoshan Yang et.al.|[2611.27047](https://arxiv.org/abs/2611.27047)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
-|**2026-11-19**|**PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation**|Kai Lu et.al.|[2611.26596](https://arxiv.org/abs/2611.26596)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
-|**2026-11-19**|**Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience**| EngineAI et.al.|[2611.26420](https://arxiv.org/abs/2611.26420)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
-|**2026-11-18**|**WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation**|Qianzhong Chen et.al.|[2611.25251](https://arxiv.org/abs/2611.25251)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
+|**2026-11-23**|**BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight**|Zhaoshan Yang et.al.|[2611.27047](https://arxiv.org/abs/2611.27047)|null|
+|**2026-11-19**|**PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation**|Kai Lu et.al.|[2611.26596](https://arxiv.org/abs/2611.26596)|null|
+|**2026-11-19**|**Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience**| EngineAI et.al.|[2611.26420](https://arxiv.org/abs/2611.26420)|null|
+|**2026-11-18**|**WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation**|Qianzhong Chen et.al.|[2611.25251](https://arxiv.org/abs/2611.25251)|null|
 |**2026-11-18**|**WAM-Policy: World Action Models with On-Policy Distillation for Quadrupedal Loco-Manipulation**|Junlin Long et.al.|[2611.24011](https://arxiv.org/abs/2611.24011)|**[link](https://huggingface.co/models/AIGeeksGroup/WAM-Policy)**|
-|**2026-11-17**|**Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation**|Lechen Zhang et.al.|[2611.22713](https://arxiv.org/abs/2611.22713)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
+|**2026-11-17**|**Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation**|Lechen Zhang et.al.|[2611.22713](https://arxiv.org/abs/2611.22713)|null|
 |**2026-11-18**|**Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration**|Ting-Hsuan Chen et.al.|[2611.22275](https://arxiv.org/abs/2611.22275)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
 |**2026-11-14**|**Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations**|Chen Liu et.al.|[2611.19196](https://arxiv.org/abs/2611.19196)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
-|**2026-11-13**|**TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation**|Yiting Chen et.al.|[2611.18976](https://arxiv.org/abs/2611.18976)|null|
-|**2026-11-12**|**FORGE: Force-Aware Multi-Granularity Control for Efficient Humanoid Loco-Manipulation**|Liangjun Xing et.al.|[2611.17142](https://arxiv.org/abs/2611.17142)|null|
-|**2026-11-10**|**ReACT: Reflection-Consistent Modulation and Cross-Load Consistency for Humanoid Velocity Tracking Under Asymmetric Loads**|Xianghui Wang et.al.|[2611.13929](https://arxiv.org/abs/2611.13929)|null|
-|**2026-11-08**|**Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation**|Yunheng Wang et.al.|[2611.11554](https://arxiv.org/abs/2611.11554)|null|
+|**2026-11-13**|**TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation**|Yiting Chen et.al.|[2611.18976](https://arxiv.org/abs/2611.18976)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
+|**2026-11-26**|**FORGE: Force-Aware Multi-Granularity Control for Efficient Humanoid Loco-Manipulation**|Liangjun Xing et.al.|[2611.17142](https://arxiv.org/abs/2611.17142)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
+|**2026-11-10**|**ReACT: Reflection-Consistent Modulation and Cross-Load Consistency for Humanoid Velocity Tracking Under Asymmetric Loads**|Xianghui Wang et.al.|[2611.13929](https://arxiv.org/abs/2611.13929)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
+|**2026-11-08**|**Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation**|Yunheng Wang et.al.|[2611.11554](https://arxiv.org/abs/2611.11554)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
 |**2026-11-07**|**RoboMoCap: A Large-Scale Whole-Body Motion Capture Dataset with Egocentric Vision for Robot Learning**|Mayur Deshmukh et.al.|[2611.10994](https://arxiv.org/abs/2611.10994)|**[link](https://huggingface.co/spaces/myshi/motion-viewer)**|
-|**2026-11-07**|**DreamVLA: From Generated Human Motions to Humanoid Vision-Language-Action Policies**|Kevin Park et.al.|[2611.10872](https://arxiv.org/abs/2611.10872)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
+|**2026-11-07**|**DreamVLA: From Generated Human Motions to Humanoid Vision-Language-Action Policies**|Kevin Park et.al.|[2611.10872](https://arxiv.org/abs/2611.10872)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
 |**2026-11-06**|**Grasp-TAGS: Task-Aware Grasp Selection via Critic Distillation for Prehensile Loco-Manipulation**|Xun Tu et.al.|[2611.09864](https://arxiv.org/abs/2611.09864)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-11-06**|**Autonomous Whole-body Loco-manipulation Using a Snake Robot**|Adarsh Salagame et.al.|[2611.09777](https://arxiv.org/abs/2611.09777)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-11-06**|**SUGARv2: Learning Diverse Visual Humanoid Loco-Manipulation Skills from Synthesized Interaction References**|Tianshu Wu et.al.|[2611.09266](https://arxiv.org/abs/2611.09266)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
@@ -712,27 +749,31 @@
 |**2026-09-29**|**OTRetarget: Joint Robot and Object Motion Retargeting via Optimal Transport**|Guillaume Besset et.al.|[2609.36602](https://arxiv.org/abs/2609.36602)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
 |**2026-09-29**|**EquivDP3: A SIM(3)-Invariant Point-Cloud Encoder for Data-Efficient Humanoid Loco-Manipulation**|Abu Hanif Muhammad Syarubany et.al.|[2609.36575](https://arxiv.org/abs/2609.36575)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
 ## Imitation Learning
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-11-25**|**One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics**|Shuaijun Liu et.al.|[2611.34925](https://arxiv.org/abs/2611.34925)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
+|**2026-11-26**|**The Right Kind of Wrong: Counterfactual Data for Reward Learning in Manipulation**|Gokul Kannan Thiruvenkadam et.al.|[2611.36563](https://arxiv.org/abs/2611.36563)|null|
+|**2026-11-26**|**HandQuery: Dense Vertex Queries for Multi-View 4D Hand Reconstruction**|Yi Gu et.al.|[2611.36369](https://arxiv.org/abs/2611.36369)|null|
+|**2026-11-26**|**GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation**|Xiangyang Liu et.al.|[2611.35867](https://arxiv.org/abs/2611.35867)|null|
+|**2026-11-25**|**VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction**|Jinxian Zhou et.al.|[2611.35328](https://arxiv.org/abs/2611.35328)|null|
+|**2026-11-25**|**One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics**|Shuaijun Liu et.al.|[2611.34925](https://arxiv.org/abs/2611.34925)|**[link](https://github.com/anonymous-2026/OneOcean)**|
 |**2026-11-25**|**ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking**|Jasper Gerigk et.al.|[2611.34741](https://arxiv.org/abs/2611.34741)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-11-25**|**Provably Efficient Concave Utility Reinforcement Learning with Linear Function Approximation**|Max Qiushi Lin et.al.|[2611.34678](https://arxiv.org/abs/2611.34678)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-11-25**|**Normalizing Flows are Capable World Models**|Zijia Li et.al.|[2611.33872](https://arxiv.org/abs/2611.33872)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-11-25**|**FailPoint-X: A Policy-Matched, Failure-Anchored Benchmark for Offline VLA Post-Training from Human Takeovers**|Zirui Li et.al.|[2611.33769](https://arxiv.org/abs/2611.33769)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-11-24**|**Temporal Conditioning for Human Behavioral Cloning in Chess**|Victor Dziwniel et.al.|[2611.33106](https://arxiv.org/abs/2611.33106)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
-|**2026-11-24**|**From Historical Schedules to On-Sky Control: Autonomous Scheduling on the 4-m Blanco Telescope**|Rachel Hur et.al.|[2611.32963](https://arxiv.org/abs/2611.32963)|null|
+|**2026-11-24**|**From Historical Schedules to On-Sky Control: Autonomous Scheduling on the 4-m Blanco Telescope**|Rachel Hur et.al.|[2611.32963](https://arxiv.org/abs/2611.32963)|**[link](https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy)**|
 |**2026-11-24**|**Reading Geometric Anchors: Viewpoint Generalization in Imitation Learning for Robotic Manipulation with RGB-Only Deployment**|Chengyu Tao et.al.|[2611.32162](https://arxiv.org/abs/2611.32162)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-11-24**|**RetraQ: Manifold-Constrained Critic Guidance for Flow Policies in RL**|Xuanzhuo Liu et.al.|[2611.32148](https://arxiv.org/abs/2611.32148)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-11-23**|**ABI: Actor-Free Behavior-Induced Representations for Zero-Shot Test-Time Guidance**|Yifei Yao et.al.|[2611.30636](https://arxiv.org/abs/2611.30636)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
-|**2026-11-23**|**JaxNaviSim: A GPU-Accelerated, Data-Driven Simulator and Learning Benchmark for Maritime Navigation**|Quang Anh Pham et.al.|[2611.30600](https://arxiv.org/abs/2611.30600)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
-|**2026-11-23**|**AXE: AlpaSim E2E Closed Loop Challenge Technical Report**|Joonhee Lim et.al.|[2611.30511](https://arxiv.org/abs/2611.30511)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
-|**2026-11-23**|**MoMa-NMP: Scene-Scale Neural Motion Planning for Mobile Manipulators**|Adam Kan et.al.|[2611.29913](https://arxiv.org/abs/2611.29913)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
-|**2026-11-23**|**ProMix: Efficient Data Mixture Optimization for Robotic Imitation via Proxy-Reference DRO**|Qie Sima et.al.|[2611.29873](https://arxiv.org/abs/2611.29873)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
-|**2026-11-21**|**ViewPACT: Multi-View Geometric Augmentation and Pose-Action Co-Training for Viewpoint-Robust Manipulation**|Chenglang Tu et.al.|[2611.29068](https://arxiv.org/abs/2611.29068)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
+|**2026-11-23**|**JaxNaviSim: A GPU-Accelerated, Data-Driven Simulator and Learning Benchmark for Maritime Navigation**|Quang Anh Pham et.al.|[2611.30600](https://arxiv.org/abs/2611.30600)|null|
+|**2026-11-23**|**AXE: AlpaSim E2E Closed Loop Challenge Technical Report**|Joonhee Lim et.al.|[2611.30511](https://arxiv.org/abs/2611.30511)|null|
+|**2026-11-23**|**MoMa-NMP: Scene-Scale Neural Motion Planning for Mobile Manipulators**|Adam Kan et.al.|[2611.29913](https://arxiv.org/abs/2611.29913)|null|
+|**2026-11-23**|**ProMix: Efficient Data Mixture Optimization for Robotic Imitation via Proxy-Reference DRO**|Qie Sima et.al.|[2611.29873](https://arxiv.org/abs/2611.29873)|null|
+|**2026-11-21**|**ViewPACT: Multi-View Geometric Augmentation and Pose-Action Co-Training for Viewpoint-Robust Manipulation**|Chenglang Tu et.al.|[2611.29068](https://arxiv.org/abs/2611.29068)|null|
 |**2026-11-20**|**EgoLAM: Learning Latent Actions from Hand and Head Motion**|Ziyi Ding et.al.|[2611.27290](https://arxiv.org/abs/2611.27290)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-11-19**|**FlowScope: 3D Scene Flow Pretraining Improves Surgical Robot Policies**|John J. Han et.al.|[2611.26865](https://arxiv.org/abs/2611.26865)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-11-19**|**NitroGen: Observations on the Action Dynamics, Visual Instruction Following, and Spatial Exploration**|Shengyuan Lin et.al.|[2611.26807](https://arxiv.org/abs/2611.26807)|null|
@@ -867,5 +908,5 @@
 |**2026-10-15**|**X-Fly: Learning to Reach and Stop in Full-Chunk Aerial Vision-Language Navigation**|Ruibin Ju et.al.|[2610.21450](https://arxiv.org/abs/2610.21450)|**[link](https://github.com/BaiShuanghao/my_arXiv_daily)**|
 |**2026-10-14**|**Modeling and Understanding Neural Weights of Humanoid Policies with Diffusion**|Huixuan Cheng et.al.|[2610.20606](https://arxiv.org/abs/2610.20606)|**[link](https://github.com/YanjieZe/awesome-humanoid-robot-learning)**|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
