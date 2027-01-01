@@ -7,7 +7,7 @@
 
 ##
 
-This repository hosts the source code for cv-arxiv-daily, an useful sripts to fetch arxiv paper daily. 
+This repository hosts the source code for cv-arxiv-daily, an useful scripts to fetch arxiv paper daily. 
 
 ## Overview
 
@@ -55,5 +55,5 @@ This codebase is composed of the following parts:
 - [ ] Support more `arxiv` filters
 - [ ] Archive old papers
 - [ ] Language translation ([`ChatGPT`](https://chat.openai.com/chat))
-- [ ] Usefull comments
+- [ ] Useful comments
 - [ ] ...
